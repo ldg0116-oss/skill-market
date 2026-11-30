@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T02:43:31.438494+00:00",
+  "generated_at": "2026-11-30T03:26:03.944933+00:00",
   "count": 25,
   "categories": [
     "코딩",
@@ -36,14 +36,74 @@
         "cursor",
         "codex"
       ],
-      "stars": 330585,
-      "forks": 27781,
-      "open_issues": 265,
-      "pushed_at": "2026-11-19",
-      "days_since_push": 3,
+      "stars": 335690,
+      "forks": 28266,
+      "open_issues": 261,
+      "pushed_at": "2026-11-29",
+      "days_since_push": 0,
       "license": "MIT",
       "license_ok": true,
       "topics": [],
+      "archived": false,
+      "category": "코딩",
+      "difficulty": "중급",
+      "score": {
+        "유지보수": 15,
+        "설치편의": 12,
+        "비용": 10,
+        "보안": 12,
+        "실용성(자동)": 25,
+        "완성도(자동)": 20,
+        "합계": 94
+      },
+      "source": "github-api"
+    },
+    {
+      "ko": "슈퍼파워",
+      "ko_desc": "브레인스토밍→계획→TDD→리뷰를 강제하는 개발 방법론 스킬 세트",
+      "what": "코딩용 AI가 생각 정리 → 계획 → 테스트 먼저 → 검토 순서를 지키게 만드는 개발 방법 스킬 묶음입니다. 프로그램을 만드는 사람을 위한 것입니다.",
+      "rec": "추천",
+      "comment": "코드 품질은 확실히 오르지만 토큰 1.5~2배. 작은 수정엔 끄고 새 기능 만들 때만",
+      "pros": "체계적 절차로 품질·재현성↑, 16개 도구 호환",
+      "cons": "토큰 1.5~2배, 작은 수정에도 절차 강제, 훅·셸 스크립트 실행",
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "name": "superpowers",
+      "owner": "obra",
+      "publisher": {
+        "login": "obra",
+        "name": "Jesse Vincent",
+        "kind": "user",
+        "verified": null,
+        "website": "http://fsck.com"
+      },
+      "description": "An agentic skills framework & software development methodology that works.",
+      "type": "skill",
+      "official": false,
+      "compat": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "opencode"
+      ],
+      "stars": 329980,
+      "forks": 29402,
+      "open_issues": 377,
+      "pushed_at": "2026-11-28",
+      "days_since_push": 1,
+      "license": "MIT",
+      "license_ok": true,
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
       "archived": false,
       "category": "코딩",
       "difficulty": "중급",
@@ -83,11 +143,11 @@
       "compat": [
         "claude-code"
       ],
-      "stars": 309072,
-      "forks": 45473,
-      "open_issues": 190,
-      "pushed_at": "2026-11-20",
-      "days_since_push": 3,
+      "stars": 313077,
+      "forks": 45973,
+      "open_issues": 249,
+      "pushed_at": "2026-11-23",
+      "days_since_push": 6,
       "license": "MIT",
       "license_ok": true,
       "topics": [
@@ -111,58 +171,6 @@
         "실용성(자동)": 25,
         "완성도(자동)": 20,
         "합계": 94
-      },
-      "source": "github-api"
-    },
-    {
-      "ko": "앤트로픽 공식 스킬",
-      "ko_desc": "워드·PDF·PPT·엑셀 생성 등 공식 스킬 모음. SKILL.md 형식의 기준",
-      "what": "Claude를 만든 Anthropic이 직접 공개한 스킬 모음입니다. 워드·PDF·발표 자료·엑셀 파일을 만드는 스킬과, 스킬을 새로 만들 때 본보기로 삼을 예시가 들어 있습니다.",
-      "rec": "필수",
-      "comment": "가장 먼저 설치. 문서 작업이 바로 체감되고, 다른 스킬 만들 때 템플릿 역할",
-      "pros": "공식·무료·설치 2줄, 문서 품질 높음, 스킬 작성 템플릿 포함",
-      "cons": "문서 스킬은 source-available(수정 배포 제한), 코딩 워크플로 스킬은 없음",
-      "repo": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "name": "skills",
-      "owner": "anthropics",
-      "publisher": {
-        "login": "anthropics",
-        "name": "Anthropic",
-        "kind": "org",
-        "verified": true,
-        "website": "https://anthropic.com"
-      },
-      "description": "Public repository for Agent Skills",
-      "type": "skill",
-      "official": true,
-      "compat": [
-        "claude-code",
-        "claude.ai",
-        "codex",
-        "gemini-cli"
-      ],
-      "stars": 199051,
-      "forks": 23297,
-      "open_issues": 1569,
-      "pushed_at": "2026-11-16",
-      "days_since_push": 6,
-      "license": "미표기",
-      "license_ok": false,
-      "topics": [
-        "agent-skills"
-      ],
-      "archived": false,
-      "category": "기획·문서",
-      "difficulty": "입문",
-      "score": {
-        "유지보수": 15,
-        "설치편의": 12,
-        "비용": 10,
-        "보안": 10,
-        "실용성(자동)": 25,
-        "완성도(자동)": 20,
-        "합계": 92
       },
       "source": "github-api"
     },
@@ -194,11 +202,11 @@
         "gemini-cli",
         "cursor"
       ],
-      "stars": 119794,
-      "forks": 12451,
-      "open_issues": 129,
-      "pushed_at": "2026-11-18",
-      "days_since_push": 4,
+      "stars": 121389,
+      "forks": 12632,
+      "open_issues": 120,
+      "pushed_at": "2026-11-24",
+      "days_since_push": 5,
       "license": "MIT",
       "license_ok": true,
       "topics": [
@@ -217,69 +225,9 @@
         "설치편의": 12,
         "비용": 10,
         "보안": 12,
-        "실용성(자동)": 24,
-        "완성도(자동)": 19,
-        "합계": 92
-      },
-      "source": "github-api"
-    },
-    {
-      "ko": "슈퍼파워",
-      "ko_desc": "브레인스토밍→계획→TDD→리뷰를 강제하는 개발 방법론 스킬 세트",
-      "what": "코딩용 AI가 생각 정리 → 계획 → 테스트 먼저 → 검토 순서를 지키게 만드는 개발 방법 스킬 묶음입니다. 프로그램을 만드는 사람을 위한 것입니다.",
-      "rec": "추천",
-      "comment": "코드 품질은 확실히 오르지만 토큰 1.5~2배. 작은 수정엔 끄고 새 기능 만들 때만",
-      "pros": "체계적 절차로 품질·재현성↑, 16개 도구 호환",
-      "cons": "토큰 1.5~2배, 작은 수정에도 절차 강제, 훅·셸 스크립트 실행",
-      "repo": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "name": "superpowers",
-      "owner": "obra",
-      "publisher": {
-        "login": "obra",
-        "name": "Jesse Vincent",
-        "kind": "user",
-        "verified": null,
-        "website": "http://fsck.com"
-      },
-      "description": "An agentic skills framework & software development methodology that works.",
-      "type": "skill",
-      "official": false,
-      "compat": [
-        "claude-code",
-        "codex",
-        "cursor",
-        "gemini-cli",
-        "opencode"
-      ],
-      "stars": 324227,
-      "forks": 28761,
-      "open_issues": 363,
-      "pushed_at": "2026-11-03",
-      "days_since_push": 19,
-      "license": "MIT",
-      "license_ok": true,
-      "topics": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
-      ],
-      "archived": false,
-      "category": "코딩",
-      "difficulty": "중급",
-      "score": {
-        "유지보수": 12,
-        "설치편의": 12,
-        "비용": 10,
-        "보안": 12,
         "실용성(자동)": 25,
         "완성도(자동)": 20,
-        "합계": 91
+        "합계": 94
       },
       "source": "github-api"
     },
@@ -308,10 +256,10 @@
       "compat": [
         "mcp"
       ],
-      "stars": 98398,
-      "forks": 20694,
-      "open_issues": 5163,
-      "pushed_at": "2026-11-23",
+      "stars": 98657,
+      "forks": 21238,
+      "open_issues": 5723,
+      "pushed_at": "2026-11-29",
       "days_since_push": 0,
       "license": "MIT",
       "license_ok": true,
@@ -358,10 +306,10 @@
       "compat": [
         "codex"
       ],
-      "stars": 136155,
-      "forks": 21599,
-      "open_issues": 28296,
-      "pushed_at": "2026-11-23",
+      "stars": 136808,
+      "forks": 21678,
+      "open_issues": 28934,
+      "pushed_at": "2026-11-30",
       "days_since_push": 0,
       "license": "Apache-2.0",
       "license_ok": true,
@@ -377,6 +325,58 @@
         "실용성(자동)": 25,
         "완성도(자동)": 20,
         "합계": 90
+      },
+      "source": "github-api"
+    },
+    {
+      "ko": "앤트로픽 공식 스킬",
+      "ko_desc": "워드·PDF·PPT·엑셀 생성 등 공식 스킬 모음. SKILL.md 형식의 기준",
+      "what": "Claude를 만든 Anthropic이 직접 공개한 스킬 모음입니다. 워드·PDF·발표 자료·엑셀 파일을 만드는 스킬과, 스킬을 새로 만들 때 본보기로 삼을 예시가 들어 있습니다.",
+      "rec": "필수",
+      "comment": "가장 먼저 설치. 문서 작업이 바로 체감되고, 다른 스킬 만들 때 템플릿 역할",
+      "pros": "공식·무료·설치 2줄, 문서 품질 높음, 스킬 작성 템플릿 포함",
+      "cons": "문서 스킬은 source-available(수정 배포 제한), 코딩 워크플로 스킬은 없음",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "name": "skills",
+      "owner": "anthropics",
+      "publisher": {
+        "login": "anthropics",
+        "name": "Anthropic",
+        "kind": "org",
+        "verified": true,
+        "website": "https://anthropic.com"
+      },
+      "description": "Public repository for Agent Skills",
+      "type": "skill",
+      "official": true,
+      "compat": [
+        "claude-code",
+        "claude.ai",
+        "codex",
+        "gemini-cli"
+      ],
+      "stars": 202400,
+      "forks": 23684,
+      "open_issues": 1600,
+      "pushed_at": "2026-11-16",
+      "days_since_push": 13,
+      "license": "미표기",
+      "license_ok": false,
+      "topics": [
+        "agent-skills"
+      ],
+      "archived": false,
+      "category": "기획·문서",
+      "difficulty": "입문",
+      "score": {
+        "유지보수": 12,
+        "설치편의": 12,
+        "비용": 10,
+        "보안": 10,
+        "실용성(자동)": 25,
+        "완성도(자동)": 20,
+        "합계": 89
       },
       "source": "github-api"
     },
@@ -405,10 +405,10 @@
       "compat": [
         "gemini-cli"
       ],
-      "stars": 109008,
-      "forks": 14978,
-      "open_issues": 728,
-      "pushed_at": "2026-11-23",
+      "stars": 109388,
+      "forks": 15041,
+      "open_issues": 784,
+      "pushed_at": "2026-11-30",
       "days_since_push": 0,
       "license": "Apache-2.0",
       "license_ok": true,
@@ -460,10 +460,10 @@
       "compat": [
         "mcp"
       ],
-      "stars": 211852,
-      "forks": 61630,
-      "open_issues": 1270,
-      "pushed_at": "2026-11-23",
+      "stars": 212499,
+      "forks": 61700,
+      "open_issues": 1318,
+      "pushed_at": "2026-11-30",
       "days_since_push": 0,
       "license": "NOASSERTION",
       "license_ok": false,
@@ -528,11 +528,11 @@
       "compat": [
         "mcp"
       ],
-      "stars": 92168,
-      "forks": 11976,
-      "open_issues": 18,
-      "pushed_at": "2026-11-19",
-      "days_since_push": 3,
+      "stars": 92361,
+      "forks": 12007,
+      "open_issues": 31,
+      "pushed_at": "2026-11-27",
+      "days_since_push": 2,
       "license": "NOASSERTION",
       "license_ok": false,
       "topics": [],
@@ -547,6 +547,57 @@
         "실용성(자동)": 21,
         "완성도(자동)": 17,
         "합계": 82
+      },
+      "source": "github-api"
+    },
+    {
+      "ko": "클로드 공식 플러그인 디렉터리",
+      "ko_desc": "/plugin > Discover 에 뜨는 공식 목록",
+      "what": "Anthropic이 직접 관리하는 Claude Code 플러그인 목록입니다. Claude Code 안에서 플러그인을 찾을 때 보이는 그 목록입니다.",
+      "rec": "추천",
+      "comment": "Claude Code 안에서 이미 보임. 별도 설치 불필요, 주 1회 훑어보기용",
+      "pros": "공식 디렉터리, Claude Code 내장",
+      "cons": "서드파티 포함이라 '공식'이 품질 보증은 아님",
+      "repo": "anthropics/claude-plugins-official",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "name": "claude-plugins-official",
+      "owner": "anthropics",
+      "publisher": {
+        "login": "anthropics",
+        "name": "Anthropic",
+        "kind": "org",
+        "verified": true,
+        "website": "https://anthropic.com"
+      },
+      "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+      "type": "marketplace",
+      "official": true,
+      "compat": [
+        "claude-code"
+      ],
+      "stars": 48695,
+      "forks": 5131,
+      "open_issues": 1347,
+      "pushed_at": "2026-11-29",
+      "days_since_push": 0,
+      "license": "Apache-2.0",
+      "license_ok": true,
+      "topics": [
+        "claude-code",
+        "mcp",
+        "skills"
+      ],
+      "archived": false,
+      "category": "자동화",
+      "difficulty": "중급",
+      "score": {
+        "유지보수": 15,
+        "설치편의": 12,
+        "비용": 10,
+        "보안": 15,
+        "실용성(자동)": 16,
+        "완성도(자동)": 12,
+        "합계": 80
       },
       "source": "github-api"
     },
@@ -575,10 +626,10 @@
       "compat": [
         "copilot"
       ],
-      "stars": 41450,
-      "forks": 5412,
-      "open_issues": 107,
-      "pushed_at": "2026-11-23",
+      "stars": 41676,
+      "forks": 5463,
+      "open_issues": 155,
+      "pushed_at": "2026-11-30",
       "days_since_push": 0,
       "license": "MIT",
       "license_ok": true,
@@ -635,11 +686,11 @@
         "copilot",
         "gemini-cli"
       ],
-      "stars": 40502,
-      "forks": 3578,
-      "open_issues": 802,
-      "pushed_at": "2026-11-17",
-      "days_since_push": 6,
+      "stars": 41410,
+      "forks": 3688,
+      "open_issues": 817,
+      "pushed_at": "2026-11-30",
+      "days_since_push": 0,
       "license": "MIT",
       "license_ok": true,
       "topics": [],
@@ -654,57 +705,6 @@
         "실용성(자동)": 15,
         "완성도(자동)": 12,
         "합계": 80
-      },
-      "source": "github-api"
-    },
-    {
-      "ko": "클로드 공식 플러그인 디렉터리",
-      "ko_desc": "/plugin > Discover 에 뜨는 공식 목록",
-      "what": "Anthropic이 직접 관리하는 Claude Code 플러그인 목록입니다. Claude Code 안에서 플러그인을 찾을 때 보이는 그 목록입니다.",
-      "rec": "추천",
-      "comment": "Claude Code 안에서 이미 보임. 별도 설치 불필요, 주 1회 훑어보기용",
-      "pros": "공식 디렉터리, Claude Code 내장",
-      "cons": "서드파티 포함이라 '공식'이 품질 보증은 아님",
-      "repo": "anthropics/claude-plugins-official",
-      "url": "https://github.com/anthropics/claude-plugins-official",
-      "name": "claude-plugins-official",
-      "owner": "anthropics",
-      "publisher": {
-        "login": "anthropics",
-        "name": "Anthropic",
-        "kind": "org",
-        "verified": true,
-        "website": "https://anthropic.com"
-      },
-      "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-      "type": "marketplace",
-      "official": true,
-      "compat": [
-        "claude-code"
-      ],
-      "stars": 47993,
-      "forks": 4993,
-      "open_issues": 1329,
-      "pushed_at": "2026-11-22",
-      "days_since_push": 0,
-      "license": "Apache-2.0",
-      "license_ok": true,
-      "topics": [
-        "claude-code",
-        "mcp",
-        "skills"
-      ],
-      "archived": false,
-      "category": "자동화",
-      "difficulty": "중급",
-      "score": {
-        "유지보수": 15,
-        "설치편의": 12,
-        "비용": 10,
-        "보안": 15,
-        "실용성(자동)": 15,
-        "완성도(자동)": 12,
-        "합계": 79
       },
       "source": "github-api"
     },
@@ -736,11 +736,11 @@
         "cursor",
         "chatgpt"
       ],
-      "stars": 65296,
-      "forks": 3268,
-      "open_issues": 60,
-      "pushed_at": "2026-11-22",
-      "days_since_push": 0,
+      "stars": 65660,
+      "forks": 3286,
+      "open_issues": 58,
+      "pushed_at": "2026-11-28",
+      "days_since_push": 1,
       "license": "MIT",
       "license_ok": true,
       "topics": [
@@ -788,10 +788,10 @@
       "compat": [
         "claude-code"
       ],
-      "stars": 58608,
-      "forks": 5000,
-      "open_issues": 1309,
-      "pushed_at": "2026-11-23",
+      "stars": 59062,
+      "forks": 5035,
+      "open_issues": 1349,
+      "pushed_at": "2026-11-30",
       "days_since_push": 0,
       "license": "NOASSERTION",
       "license_ok": false,
@@ -855,10 +855,10 @@
       "compat": [
         "claude-code"
       ],
-      "stars": 42808,
-      "forks": 4525,
-      "open_issues": 7,
-      "pushed_at": "2026-11-23",
+      "stars": 43067,
+      "forks": 4572,
+      "open_issues": 13,
+      "pushed_at": "2026-11-30",
       "days_since_push": 0,
       "license": "MIT",
       "license_ok": true,
@@ -923,11 +923,11 @@
       "compat": [
         "mcp"
       ],
-      "stars": 40019,
-      "forks": 3480,
-      "open_issues": 0,
-      "pushed_at": "2026-11-18",
-      "days_since_push": 4,
+      "stars": 40318,
+      "forks": 3512,
+      "open_issues": 5,
+      "pushed_at": "2026-11-27",
+      "days_since_push": 2,
       "license": "Apache-2.0",
       "license_ok": true,
       "topics": [
@@ -973,10 +973,10 @@
       "compat": [
         "claude-code"
       ],
-      "stars": 34112,
-      "forks": 4096,
-      "open_issues": 562,
-      "pushed_at": "2026-11-22",
+      "stars": 34321,
+      "forks": 4163,
+      "open_issues": 609,
+      "pushed_at": "2026-11-30",
       "days_since_push": 0,
       "license": "MIT",
       "license_ok": true,
@@ -1007,68 +1007,6 @@
       "source": "github-api"
     },
     {
-      "ko": "MCP 입문 강좌",
-      "ko_desc": "MS 공식 MCP 커리큘럼, 기초부터 보안까지",
-      "what": "마이크로소프트가 만든 MCP 입문 강좌입니다. 설치하는 도구가 아니라, MCP가 무엇인지 기초부터 배우는 교재입니다.",
-      "rec": "추천",
-      "comment": "블로그 독자에게 소개할 교육 자료. 직접 쓰기보다 '여기서 배우세요' 링크용",
-      "pros": "MS 공식 커리큘럼, 무료, 다국어",
-      "cons": "강좌라 바로 쓰는 도구 아님",
-      "repo": "microsoft/mcp-for-beginners",
-      "url": "https://github.com/microsoft/mcp-for-beginners",
-      "name": "mcp-for-beginners",
-      "owner": "microsoft",
-      "publisher": {
-        "login": "microsoft",
-        "name": "Microsoft",
-        "kind": "org",
-        "verified": true,
-        "website": "https://opensource.microsoft.com"
-      },
-      "description": "This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed for developers, it focuses on practical techniques for building modular, scalable, and secure AI workflows from session setup to service orchestration.",
-      "type": "education",
-      "official": true,
-      "compat": [
-        "mcp"
-      ],
-      "stars": 17699,
-      "forks": 5698,
-      "open_issues": 44,
-      "pushed_at": "2026-11-21",
-      "days_since_push": 2,
-      "license": "MIT",
-      "license_ok": true,
-      "topics": [
-        "csharp",
-        "java",
-        "javascript",
-        "javascript-applications",
-        "mcp",
-        "mcp-client",
-        "mcp-security",
-        "mcp-server",
-        "model",
-        "model-context-protocol",
-        "modelcontextprotocol",
-        "python",
-        "rust",
-        "typescript"
-      ],
-      "archived": false,
-      "category": "비개발자",
-      "difficulty": "입문",
-      "score": {
-        "유지보수": 15,
-        "설치편의": 14,
-        "비용": 10,
-        "보안": 15,
-        "실용성(자동)": 12,
-        "완성도(자동)": 9,
-        "합계": 75
-      },
-      "source": "github-api"
-    },
-    {
       "ko": "깃허브 MCP 서버",
       "ko_desc": "이슈·PR·코드 검색을 대화로 처리",
       "what": "AI가 GitHub의 저장소, 이슈, 변경 요청을 읽고 다루게 해 주는 GitHub 공식 연결 장치(MCP)입니다. GitHub로 코드를 관리하는 사람에게 쓸모가 있습니다.",
@@ -1093,11 +1031,11 @@
       "compat": [
         "mcp"
       ],
-      "stars": 34673,
-      "forks": 5408,
-      "open_issues": 457,
-      "pushed_at": "2026-11-21",
-      "days_since_push": 1,
+      "stars": 34853,
+      "forks": 5457,
+      "open_issues": 495,
+      "pushed_at": "2026-11-30",
+      "days_since_push": 0,
       "license": "MIT",
       "license_ok": true,
       "topics": [
@@ -1144,11 +1082,11 @@
       "compat": [
         "all"
       ],
-      "stars": 27532,
-      "forks": 2067,
-      "open_issues": 129,
+      "stars": 27760,
+      "forks": 2102,
+      "open_issues": 132,
       "pushed_at": "2026-11-04",
-      "days_since_push": 18,
+      "days_since_push": 25,
       "license": "Apache-2.0",
       "license_ok": true,
       "topics": [
@@ -1165,6 +1103,68 @@
         "실용성(자동)": 13,
         "완성도(자동)": 10,
         "합계": 74
+      },
+      "source": "github-api"
+    },
+    {
+      "ko": "MCP 입문 강좌",
+      "ko_desc": "MS 공식 MCP 커리큘럼, 기초부터 보안까지",
+      "what": "마이크로소프트가 만든 MCP 입문 강좌입니다. 설치하는 도구가 아니라, MCP가 무엇인지 기초부터 배우는 교재입니다.",
+      "rec": "추천",
+      "comment": "블로그 독자에게 소개할 교육 자료. 직접 쓰기보다 '여기서 배우세요' 링크용",
+      "pros": "MS 공식 커리큘럼, 무료, 다국어",
+      "cons": "강좌라 바로 쓰는 도구 아님",
+      "repo": "microsoft/mcp-for-beginners",
+      "url": "https://github.com/microsoft/mcp-for-beginners",
+      "name": "mcp-for-beginners",
+      "owner": "microsoft",
+      "publisher": {
+        "login": "microsoft",
+        "name": "Microsoft",
+        "kind": "org",
+        "verified": true,
+        "website": "https://opensource.microsoft.com"
+      },
+      "description": "This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed for developers, it focuses on practical techniques for building modular, scalable, and secure AI workflows from session setup to service orchestration.",
+      "type": "education",
+      "official": true,
+      "compat": [
+        "mcp"
+      ],
+      "stars": 17766,
+      "forks": 5713,
+      "open_issues": 44,
+      "pushed_at": "2026-11-21",
+      "days_since_push": 9,
+      "license": "MIT",
+      "license_ok": true,
+      "topics": [
+        "csharp",
+        "java",
+        "javascript",
+        "javascript-applications",
+        "mcp",
+        "mcp-client",
+        "mcp-security",
+        "mcp-server",
+        "model",
+        "model-context-protocol",
+        "modelcontextprotocol",
+        "python",
+        "rust",
+        "typescript"
+      ],
+      "archived": false,
+      "category": "비개발자",
+      "difficulty": "입문",
+      "score": {
+        "유지보수": 12,
+        "설치편의": 14,
+        "비용": 10,
+        "보안": 15,
+        "실용성(자동)": 12,
+        "완성도(자동)": 9,
+        "합계": 72
       },
       "source": "github-api"
     },
@@ -1194,10 +1194,10 @@
         "claude-code",
         "cursor"
       ],
-      "stars": 336,
-      "forks": 102,
-      "open_issues": 42,
-      "pushed_at": "2026-11-23",
+      "stars": 339,
+      "forks": 105,
+      "open_issues": 36,
+      "pushed_at": "2026-11-29",
       "days_since_push": 0,
       "license": "Apache-2.0",
       "license_ok": true,
@@ -1245,11 +1245,11 @@
       "compat": [
         "claude-code"
       ],
-      "stars": 26731,
-      "forks": 3041,
-      "open_issues": 9,
+      "stars": 26854,
+      "forks": 3053,
+      "open_issues": 11,
       "pushed_at": "2026-11-02",
-      "days_since_push": 20,
+      "days_since_push": 27,
       "license": "MIT",
       "license_ok": true,
       "topics": [
@@ -1303,11 +1303,11 @@
       "compat": [
         "cursor"
       ],
-      "stars": 41182,
-      "forks": 3555,
-      "open_issues": 130,
+      "stars": 41203,
+      "forks": 3562,
+      "open_issues": 140,
       "pushed_at": "2026-05-30",
-      "days_since_push": 176,
+      "days_since_push": 183,
       "license": "CC0-1.0",
       "license_ok": true,
       "topics": [
@@ -1356,11 +1356,11 @@
       "compat": [
         "claude-code"
       ],
-      "stars": 10349,
-      "forks": 1903,
-      "open_issues": 45,
+      "stars": 10995,
+      "forks": 2036,
+      "open_issues": 48,
       "pushed_at": "2026-10-03",
-      "days_since_push": 50,
+      "days_since_push": 57,
       "license": "MIT",
       "license_ok": true,
       "topics": [
